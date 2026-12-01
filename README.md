@@ -29,7 +29,6 @@
 💻  Android • AI Tools • Web Apps • Developer Tooling
 🎯  Currently building DEVKIT, CRAFTLY, GITORA, AURIX & DOCMIFY
 💬  Ask me about Kotlin, TypeScript, Next.js, Capacitor, PWA & AI Coding
-📫  treadingnayon@gmail.com
 ⚡  I build mobile-first tools that work offline — no ads, no internet needed
 ```
 
@@ -73,6 +72,27 @@
 
 ---
 
+## 📱 All My Apps
+
+<div align="center">
+
+| | App | What it does | Live |
+|---|---|---|---|
+| 📝 | [**SMART-NOTES**](https://github.com/NayonCodeX/SMART-NOTES) | Free offline-first notes app — notes, to-do checklists, voice notes, dictation & reminders | [🌐 Live](https://nayoncodex.github.io/SMART-NOTES/) |
+| 💻 | [**GITORA**](https://github.com/NayonCodeX/GITORA) | Browser terminal & Git playground — Linux commands, virtual file system & Git, offline | [🌐 Live](https://nayoncodex.github.io/GITORA/) |
+| 📄 | [**DOCMIFY**](https://github.com/NayonCodeX/DOCMIFY) | Free PDF tools — view, merge, split, rotate, images to PDF & text stamps, all offline | [🌐 Live](https://nayoncodex.github.io/DOCMIFY/) |
+| 🔒 | [**NCX-APP-LOCK**](https://github.com/NayonCodeX/NCX-APP-LOCK) | App lock with PIN / pattern, vault & intruder log — salted SHA-256, fully offline | [🌐 Live](https://nayoncodex.github.io/NCX-APP-LOCK/) |
+| ✨ | [**CRAFTLY**](https://github.com/NayonCodeX/CRAFTLY) | AI-powered website builder — live preview, responsive templates, code editor & export | [🌐 Live](https://nayoncodex.github.io/CRAFTLY/) |
+| 🎧 | [**AURIX-MUSIC-PLAYER**](https://github.com/NayonCodeX/AURIX-MUSIC-PLAYER) | Premium offline Android music player — background playback, lock-screen controls, 5-band EQ | [🌐 Live](https://nayoncodex.github.io/AURIX-MUSIC-PLAYER/) |
+| 🧰 | [**DEVKIT**](https://github.com/NayonCodeX/DEVKIT) | Mobile-first developer toolkit + AI coding workspace — 30 tools, 10 AI modes, in-app GitHub push | Repo only |
+| 👤 | [**NayonCodeX**](https://github.com/NayonCodeX) | This profile — my GitHub home | — |
+
+</div>
+
+Made by Nayon Ahamed — [NayonCodeX](https://github.com/NayonCodeX) — [Facebook](https://facebook.com/NayonAhamedOfficial)
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -80,7 +100,7 @@
 <img src="https://github-readme-stats.vercel.app/api?username=NayonCodeX&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="170" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NayonCodeX&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" />
 
-<img src="https://streak-stats.demolab.com/?user=NayonCodeX&theme=tokyonight&hide_border=true" height="170" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=NayonCodeX&theme=tokyonight&hide_border=true" height="170" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=NayonCodeX&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
@@ -94,7 +114,6 @@
 
 <div align="center">
 
-<a href="mailto:treadingnayon@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/NayonCodeX"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://www.instagram.com/cyber.nayon"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <a href="https://www.facebook.com/NayonCodeX"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
