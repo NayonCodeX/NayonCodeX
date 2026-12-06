@@ -16,6 +16,10 @@
 <img src="https://img.shields.io/badge/📍_Bangladesh-00C853?style=for-the-badge" />
 <img src="https://img.shields.io/badge/🏢_NayonCodeX_Technologies-181717?style=for-the-badge" />
 
+<br>
+
+**🌐 [Portfolio](https://nayoncodex.github.io/) · 💻 [Command Center](https://command-center-nayoncodex.vercel.app/) · 📈 [TradePulse](https://tradepulse-nayoncodex.vercel.app/) · 📍 [GeoPulse](https://geopulse-nayoncodex.vercel.app/) · 🛡️ [WiFi Guard](https://nayon-wifi-guard-nayoncodex.vercel.app/) · 🌐 [IP Guard](https://ip-guard-nayoncodex.vercel.app/)**
+
 </div>
 
 ---
@@ -27,7 +31,7 @@
 🏢  Founder, NayonCodeX Technologies
 📍  Bangladesh
 💻  Android • AI Tools • Web Apps • Developer Tooling
-🎯  Currently building DEVKIT, CRAFTLY, GITORA, AURIX & DOCMIFY
+🎯  Currently building DEVKIT, CRAFTLY, GITORA, AURIX & DOCMIFY — plus new web tools: NexaAuth, WiFi Guard, IP Guard, TradePulse & GeoPulse
 💬  Ask me about Kotlin, TypeScript, Next.js, Capacitor, PWA & AI Coding
 ⚡  I build mobile-first tools that work offline — no ads, no internet needed
 ```
@@ -85,9 +89,19 @@
 | ✨ | [**CRAFTLY**](https://github.com/NayonCodeX/CRAFTLY) | AI-powered website builder — live preview, responsive templates, code editor & export | [🌐 Live](https://nayoncodex.github.io/CRAFTLY/) |
 | 🎧 | [**AURIX-MUSIC-PLAYER**](https://github.com/NayonCodeX/AURIX-MUSIC-PLAYER) | Premium offline Android music player — background playback, lock-screen controls, 5-band EQ | [🌐 Live](https://nayoncodex.github.io/AURIX-MUSIC-PLAYER/) |
 | 🧰 | [**DEVKIT**](https://github.com/NayonCodeX/DEVKIT) | Mobile-first developer toolkit + AI coding workspace — 30 tools, 10 AI modes, in-app GitHub push | Repo only |
+| 🔐 | [**NexaAuth**](https://github.com/NayonCodeX/nexaauth) | 2FA authenticator — TOTP codes, QR scan, encrypted vault, PIN lock, offline-first | Repo only |
+| 🛡️ | [**WiFi Guard**](https://github.com/NayonCodeX/wifi-guard) | Check your own home WiFi security — password strength, router checklist & safety tips | [🌐 Live](https://nayon-wifi-guard-nayoncodex.vercel.app/) |
+| 🌐 | [**IP Guard**](https://github.com/NayonCodeX/ip-guard) | Check your IP, VPN, WebRTC leaks & privacy score — defensive only | [🌐 Live](https://ip-guard-nayoncodex.vercel.app/) |
+| 💻 | [**Command Center**](https://github.com/NayonCodeX/command-center) | Cyber-hacker hub — real interactive terminal, command list & tools | [🌐 Live](https://command-center-nayoncodex.vercel.app/) |
+| 📈 | [**TradePulse**](https://github.com/NayonCodeX/tradepulse) | Quotex binary-options research tool — CALL/PUT signals, expiry & OTC pairs | [🌐 Live](https://tradepulse-nayoncodex.vercel.app/) |
+| 📍 | [**GeoPulse**](https://github.com/NayonCodeX/geopulse) | Live GPS tracker — map, routes, geofence, offline-first, GPX export | [🌐 Live](https://geopulse-nayoncodex.vercel.app/) |
 | 👤 | [**NayonCodeX**](https://github.com/NayonCodeX) | This profile — my GitHub home | — |
 
 </div>
+
+> 📥 **Download any app:** open its repo → green **Code** button → **Download ZIP** — or use the ZIP link in each repo's README.
+
+> 🎬 **Also:** [Doodlebug Diaries](https://www.youtube.com/channel/UCcYiZkGZ-HeTpcaZW18L1DQ) — my English kids-animation YouTube channel (Shorts only).
 
 Made by Nayon Ahamed — [NayonCodeX](https://github.com/NayonCodeX) — [Facebook](https://facebook.com/NayonAhamedOfficial)
 
@@ -100,7 +114,7 @@ Made by Nayon Ahamed — [NayonCodeX](https://github.com/NayonCodeX) — [Facebo
 <img src="https://github-readme-stats.vercel.app/api?username=NayonCodeX&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="170" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NayonCodeX&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=NayonCodeX&theme=tokyonight&hide_border=true" height="170" />
+<img src="https://github-readme-streak-stats.demolab.com/?user=NayonCodeX&theme=tokyonight&hide_border=true" height="170" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=NayonCodeX&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
@@ -116,7 +130,8 @@ Made by Nayon Ahamed — [NayonCodeX](https://github.com/NayonCodeX) — [Facebo
 
 <a href="https://github.com/NayonCodeX"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://www.instagram.com/cyber.nayon"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://www.facebook.com/NayonCodeX"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<a href="https://www.facebook.com/NayonAhamedOfficial"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<a href="https://www.youtube.com/channel/UCcYiZkGZ-HeTpcaZW18L1DQ"><img src="https://img.shields.io/badge/YouTube-Doodlebug_Diaries-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
 
 <br><br>
 
