@@ -18,6 +18,12 @@
 
 <br>
 
+[![🌐 Portfolio](https://img.shields.io/badge/🌐_Portfolio-nayoncodex.github.io-00D4FF?style=for-the-badge)](https://nayoncodex.github.io/)
+[![📱 My Apps](https://img.shields.io/badge/📱_My_Apps-15_projects-7F52FF?style=for-the-badge)](#-all-my-apps)
+[![⬇️ Download](https://img.shields.io/badge/⬇️_Download-any_app_as_ZIP-00C853?style=for-the-badge)](#-all-my-apps)
+
+<br>
+
 **🌐 [Portfolio](https://nayoncodex.github.io/) · 💻 [Command Center](https://command-center-nayoncodex.vercel.app/) · 📈 [TradePulse](https://tradepulse-nayoncodex.vercel.app/) · 📍 [GeoPulse](https://geopulse-nayoncodex.vercel.app/) · 🛡️ [WiFi Guard](https://nayon-wifi-guard-nayoncodex.vercel.app/) · 🌐 [IP Guard](https://ip-guard-nayoncodex.vercel.app/)**
 
 </div>
