@@ -1,49 +1,55 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=NAYON%20AHAMED&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=NayonCodeX%20%E2%80%A2%20Building%20Apps%2C%20AI%20and%20Digital%20Experiences&descAlignY=58&descAlign=50" width="100%" alt="Nayon Ahamed — NayonCodeX" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:001a00,100:003300&height=220&section=header&text=NAYON%20AHAMED&fontSize=52&fontColor=00ff41&animation=fadeIn&fontAlignY=36&desc=root%40nayoncodex%3A%7E%24%20whoami&descAlignY=58&descAlign=50" width="100%" alt="Nayon Ahamed — NayonCodeX" />
 
 <img src="https://avatars.githubusercontent.com/u/354069590?v=4" width="140" alt="Nayon Ahamed" />
 
-# 👋 Hi, I'm Nayon Ahamed
+# `root@nayoncodex:~$ whoami`
 
-### 🚀 Developer · Open Source Creator · Founder, NayonCodeX Technologies
-#### 🇧🇩 From Bangladesh, building for the world
+### `> Nayon Ahamed — Developer · Open Source Creator`
+#### `> Founder, NayonCodeX Technologies · Bangladesh`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D4FF&center=true&vCenter=true&width=680&lines=I+build+Android+Apps+%26+PWA+Tools;Web+Security+%26+Privacy+Tools;Offline-first+%E2%80%A2+No+ads+%E2%80%A2+Free+for+everyone;New+app+%2B+tools+published+every+day" alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00FF41&center=true&vCenter=true&width=680&lines=%24+whoami+%E2%86%92+NayonCodeX;%24+build+--android+--pwa+--security-tools;%24+mode%3A+offline-first+%C2%B7+no+ads+%C2%B7+free;%24+status%3A+shipping+new+tools+regularly" alt="Terminal typing" />
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=NayonCodeX&label=Profile%20views&color=00D4FF&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/NayonCodeX?label=Followers&style=for-the-badge&color=7F52FF" alt="Followers" />
-<img src="https://img.shields.io/badge/📍_Bangladesh-00C853?style=for-the-badge" alt="Bangladesh" />
-<img src="https://img.shields.io/badge/🏢_NayonCodeX_Technologies-181717?style=for-the-badge" alt="NayonCodeX Technologies" />
+<img src="https://komarev.com/ghpvc/?username=NayonCodeX&label=Profile%20views&color=00ff41&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/NayonCodeX?label=Followers&style=for-the-badge&color=00ff41" alt="Followers" />
+<img src="https://img.shields.io/badge/Bangladesh-000000?style=for-the-badge&logoColor=00ff41" alt="Bangladesh" />
+<img src="https://img.shields.io/badge/NayonCodeX_Technologies-000000?style=for-the-badge" alt="NayonCodeX Technologies" />
 
 <br><br>
 
-[![🌐 Portfolio](https://img.shields.io/badge/🌐_Portfolio-nayoncodex.github.io-00D4FF?style=for-the-badge)](https://nayoncodex.github.io/)
-[![💬 JelaAdda](https://img.shields.io/badge/💬_JelaAdda-Anonymous_District_Chat-006A4E?style=for-the-badge)](https://nayoncodex.github.io/jelaadda/)
-[![📱 All Apps](https://img.shields.io/badge/📱_All_Apps-Live_%26_Downloadable-7F52FF?style=for-the-badge)](#-all-my-apps--tools)
-[![⬇️ Download](https://img.shields.io/badge/⬇️_Download-Releases_%26_APKs-00C853?style=for-the-badge)](#-all-my-apps--tools)
+[![Portfolio](https://img.shields.io/badge/%24_Portfolio-nayoncodex.github.io-00ff41?style=for-the-badge)](https://nayoncodex.github.io/)
+[![JelaAdda](https://img.shields.io/badge/%24_JelaAdda-Anonymous_District_Chat-006A4E?style=for-the-badge)](https://nayoncodex.github.io/jelaadda/)
+[![All Apps](https://img.shields.io/badge/%24_All_Apps-Live_and_Downloadable-000000?style=for-the-badge)](#-ls-all-apps)
+[![Download](https://img.shields.io/badge/%24_Download-Releases_and_APKs-00ff41?style=for-the-badge)](#-ls-all-apps)
 
 </div>
 
----
+```bash
+root@nayoncodex:~$ whoami
+Nayon Ahamed — NayonCodeX
 
-## 👨‍💻 About Me
+root@nayoncodex:~$ cat /etc/profile
+role      : Developer · Open Source Creator
+company   : NayonCodeX Technologies
+location  : Bangladesh
+stack     : Android Apps · PWA Tools · Web Security · AI Tools
+mission   : free, offline-first apps anyone can download and install
+focus     : defensive security and privacy — check your own safety
+status    : [████████████████████] shipping regularly
 
-```text
-👋  Hi, I'm Nayon Ahamed — NayonCodeX
-🏢  Founder, NayonCodeX Technologies
-📍  Bangladesh
-💻  Android Apps • PWA Tools • Web Security • AI Tools
-🎯  Building free, offline-first apps anyone can download & install
-🛡️  Focus: defensive security & privacy tools — check your own safety
-⚡  New app + tools published regularly — every repo has a Release
+root@nayoncodex:~$ ./init --projects
+[ OK ] JelaAdda online        [ OK ] Security tools loaded
+[ OK ] AURIX released         [ OK ] Releases published
 ```
 
+> `// Defensive security only: tools to check and protect your own accounts, devices and websites.`
+
 ---
 
-## 🛠️ Tech Stack
+## `> ./tech-stack --list`
 
 <div align="center">
 
@@ -67,7 +73,7 @@
 
 ---
 
-## 🔥 Featured Projects
+## `> ls ~/featured-projects`
 
 <div align="center">
 
@@ -84,7 +90,7 @@
 
 ---
 
-## 🛡️ Web Security & Privacy Tools
+## `> ./security-tools --defensive`
 
 <div align="center">
 
@@ -97,12 +103,15 @@
 | 🔎 | [**TrafficLens**](https://github.com/NayonCodeX/trafficlens) | Website traffic & SEO analyser — speed, HTTPS, security headers, SEO score | [🌐 Live](https://nayoncodex.github.io/trafficlens/) |
 | 🔑 | [**PassForge**](https://github.com/NayonCodeX/passforge) | Offline crypto-grade password & passphrase generator — never stored or sent | [🌐 Live](https://nayoncodex.github.io/passforge/) |
 | #️⃣ | [**HashCheck**](https://github.com/NayonCodeX/hashcheck) | File hash verifier — check downloads are genuine | [🌐 Live](https://nayoncodex.github.io/hashcheck/) |
+| 🧱 | [**HeaderGuard**](https://github.com/NayonCodeX/headerguard) | Check your own website security headers | [🌐 Live](https://nayoncodex.github.io/headerguard/) |
+| 🍪 | [**CookieScope**](https://github.com/NayonCodeX/cookiescope) | See browser cookies and tracking, explained simply | [🌐 Live](https://nayoncodex.github.io/cookiescope/) |
+| 📷 | [**QRShield**](https://github.com/NayonCodeX/qrshield) | Check a QR code link is safe before opening it | [🌐 Live](https://nayoncodex.github.io/qrshield/) |
 
 </div>
 
 ---
 
-## 📱 All My Apps & Tools
+## `> ls ~/all-apps`
 
 <div align="center">
 
@@ -132,12 +141,12 @@
 
 ---
 
-## 📊 GitHub Stats
+## `> ./stats --live`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=NayonCodeX&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NayonCodeX&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=NayonCodeX&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true&include_all_commits=true" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NayonCodeX&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=8" height="170" alt="Top languages" />
 
 <img src="https://github-readme-streak-stats.demolab.com/?user=NayonCodeX&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
 
@@ -147,7 +156,7 @@
 
 ---
 
-## 🤝 Connect With Me
+## `> ./connect --with-me`
 
 <div align="center">
 
@@ -165,4 +174,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003300,50:001a00,100:000000&height=120&section=footer" width="100%" alt="Footer" />
