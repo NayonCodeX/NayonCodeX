@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=NAYON%20AHAMED&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=NayonCodeX%20%E2%80%A2%20Building%20Apps%2C%20AI%20%26%20Digital%20Experiences&descAlignY=58&descAlign=50" width="100%" alt="Nayon Ahamed — NayonCodeX" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=NAYON%20AHAMED&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=NayonCodeX%20%E2%80%A2%20Building%20Apps%2C%20AI%20and%20Digital%20Experiences&descAlignY=58&descAlign=50" width="100%" alt="Nayon Ahamed — NayonCodeX" />
 
 <img src="https://avatars.githubusercontent.com/u/354069590?v=4" width="140" alt="Nayon Ahamed" />
 
