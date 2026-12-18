@@ -1,30 +1,29 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:7F52FF&height=200&section=header&text=NAYON%20AHAMED&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=NayonCodeX%20%7C%20Developer%20%7C%20Creator&descAlignY=55&descAlign=50)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=NAYON%20AHAMED&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=NayonCodeX%20%E2%80%A2%20Building%20Apps%2C%20AI%20%26%20Digital%20Experiences&descAlignY=58&descAlign=50" width="100%" alt="Nayon Ahamed — NayonCodeX" />
 
-<img src="https://avatars.githubusercontent.com/u/354069590?v=4" width="150" style="border-radius:50%; border: 4px solid #00D4FF;" alt="Nayon Ahamed" />
+<img src="https://avatars.githubusercontent.com/u/354069590?v=4" width="140" alt="Nayon Ahamed" />
 
-### 🚀 Developer | Tech Enthusiast | Open Source Creator
-### 💻 Building Apps, AI & Digital Experiences
+# 👋 Hi, I'm Nayon Ahamed
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!+%F0%9F%91%8B;I+build+Android+Apps+%26+AI+Tools;Open+Source+Creator+from+Bangladesh;Building+Apps%2C+AI+%26+Digital+Experiences" alt="Typing" />
+### 🚀 Developer · Open Source Creator · Founder, NayonCodeX Technologies
+#### 🇧🇩 From Bangladesh, building for the world
 
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=NayonCodeX&label=Profile%20views&color=00D4FF&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/NayonCodeX?label=Followers&style=for-the-badge&color=7F52FF" />
-<img src="https://img.shields.io/badge/📍_Bangladesh-00C853?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🏢_NayonCodeX_Technologies-181717?style=for-the-badge" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D4FF&center=true&vCenter=true&width=680&lines=I+build+Android+Apps+%26+PWA+Tools;Web+Security+%26+Privacy+Tools;Offline-first+%E2%80%A2+No+ads+%E2%80%A2+Free+for+everyone;New+app+%2B+tools+published+every+day" alt="Typing" />
 
 <br>
+
+<img src="https://komarev.com/ghpvc/?username=NayonCodeX&label=Profile%20views&color=00D4FF&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/NayonCodeX?label=Followers&style=for-the-badge&color=7F52FF" alt="Followers" />
+<img src="https://img.shields.io/badge/📍_Bangladesh-00C853?style=for-the-badge" alt="Bangladesh" />
+<img src="https://img.shields.io/badge/🏢_NayonCodeX_Technologies-181717?style=for-the-badge" alt="NayonCodeX Technologies" />
+
+<br><br>
 
 [![🌐 Portfolio](https://img.shields.io/badge/🌐_Portfolio-nayoncodex.github.io-00D4FF?style=for-the-badge)](https://nayoncodex.github.io/)
-[![📱 My Apps](https://img.shields.io/badge/📱_My_Apps-15_projects-7F52FF?style=for-the-badge)](#-all-my-apps)
-[![⬇️ Download](https://img.shields.io/badge/⬇️_Download-any_app_as_ZIP-00C853?style=for-the-badge)](#-all-my-apps)
-
-<br>
-
-**🌐 [Portfolio](https://nayoncodex.github.io/) · 💻 [Command Center](https://command-center-nayoncodex.vercel.app/) · 📈 [TradePulse](https://tradepulse-nayoncodex.vercel.app/) · 📍 [GeoPulse](https://geopulse-nayoncodex.vercel.app/) · 🛡️ [WiFi Guard](https://nayon-wifi-guard-nayoncodex.vercel.app/) · 🌐 [IP Guard](https://ip-guard-nayoncodex.vercel.app/)**
+[![💬 JelaAdda](https://img.shields.io/badge/💬_JelaAdda-Anonymous_District_Chat-006A4E?style=for-the-badge)](https://nayoncodex.github.io/jelaadda/)
+[![📱 All Apps](https://img.shields.io/badge/📱_All_Apps-Live_%26_Downloadable-7F52FF?style=for-the-badge)](#-all-my-apps--tools)
+[![⬇️ Download](https://img.shields.io/badge/⬇️_Download-Releases_%26_APKs-00C853?style=for-the-badge)](#-all-my-apps--tools)
 
 </div>
 
@@ -36,10 +35,10 @@
 👋  Hi, I'm Nayon Ahamed — NayonCodeX
 🏢  Founder, NayonCodeX Technologies
 📍  Bangladesh
-💻  Android • AI Tools • Web Apps • Developer Tooling
-🎯  Currently building DEVKIT, CRAFTLY, GITORA, AURIX & DOCMIFY — plus new web tools: NexaAuth, WiFi Guard, IP Guard, TradePulse & GeoPulse
-💬  Ask me about Kotlin, TypeScript, Next.js, Capacitor, PWA & AI Coding
-⚡  I build mobile-first tools that work offline — no ads, no internet needed
+💻  Android Apps • PWA Tools • Web Security • AI Tools
+🎯  Building free, offline-first apps anyone can download & install
+🛡️  Focus: defensive security & privacy tools — check your own safety
+⚡  New app + tools published regularly — every repo has a Release
 ```
 
 ---
@@ -51,15 +50,18 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
 
@@ -69,47 +71,64 @@
 
 <div align="center">
 
-| | Project | What it does |
-|---|---|---|
-| 🎧 | [**AURIX MUSIC PLAYER**](https://github.com/NayonCodeX/AURIX-MUSIC-PLAYER) | Premium offline Android music player — background playback, lock-screen controls, 5-band EQ, playlists. No ads, no internet. |
-| ✨ | [**CRAFTLY**](https://github.com/NayonCodeX/CRAFTLY) | AI-powered website builder — live preview, responsive templates, code editor, AI assistance & export. |
-| 🧰 | [**DEVKIT**](https://github.com/NayonCodeX/DEVKIT) | Mobile-first developer toolkit + AI coding workspace — 30 tools, 10 AI modes, in-app GitHub push, PWA. |
-| 💻 | [**GITORA**](https://github.com/NayonCodeX/GITORA) | Android terminal like Termux — Linux commands, Git & GitHub, Python, Node.js, APK builds via Actions. |
-| 🔒 | [**NCX APP LOCK**](https://github.com/NayonCodeX/NCX-APP-LOCK) | Premium Android privacy app — App Lock, App Hider, PIN, Pattern & Biometric Security. |
-| 📄 | [**DOCMIFY**](https://github.com/NayonCodeX/DOCMIFY) | Free All-in-One PDF Editor, Scanner, Converter & OCR Android App. |
+| | Project | What it does | Try it |
+|---|---|---|---|
+| 💬 | [**JelaAdda**](https://github.com/NayonCodeX/jelaadda) | Anonymous chat with people from your own district in Bangladesh — no signup, real-time matching, 64 districts | [🌐 Live](https://nayoncodex.github.io/jelaadda/) |
+| 🎧 | [**AURIX Music Player**](https://github.com/NayonCodeX/AURIX-MUSIC-PLAYER) | Premium offline Android music player — background playback, lock-screen controls, 5-band EQ, playlists | [🌐 Live](https://nayoncodex.github.io/AURIX-MUSIC-PLAYER/) |
+| 📈 | [**TradePulse**](https://github.com/NayonCodeX/tradepulse) | Quotex binary-options research dashboard — CALL/PUT signals, expiry suggestions, OTC pairs, Dhaka time | [🌐 Live](https://tradepulse-nayoncodex.vercel.app/) |
+| 🔐 | [**NexaAuth**](https://github.com/NayonCodeX/nexaauth) | Offline 2FA authenticator — TOTP codes, QR scan, encrypted vault, PIN lock | [⬇️ APK](https://github.com/NayonCodeX/nexaauth/releases) |
+| ✨ | [**CRAFTLY**](https://github.com/NayonCodeX/CRAFTLY) | AI-powered website builder — live preview, templates, code editor & export | [🌐 Live](https://nayoncodex.github.io/CRAFTLY/) |
+| 📍 | [**GeoPulse**](https://github.com/NayonCodeX/geopulse) | Own-phone GPS tracker — live map, routes, geofence, offline queue | [🌐 Live](https://geopulse-nayoncodex.vercel.app/) |
 
 </div>
 
 ---
 
-## 📱 All My Apps
+## 🛡️ Web Security & Privacy Tools
+
+<div align="center">
+
+| | Tool | What it does | Try it |
+|---|---|---|---|
+| 🛡️ | [**WiFi Guard**](https://github.com/NayonCodeX/wifi-guard) | Check your own home WiFi security — password strength & router checklist | [🌐 Live](https://nayon-wifi-guard-nayoncodex.vercel.app/) |
+| 🌐 | [**IP Guard**](https://github.com/NayonCodeX/ip-guard) | Check your IP, VPN, WebRTC leaks & privacy score | [🌐 Live](https://ip-guard-nayoncodex.vercel.app/) |
+| 🔗 | [**LinkShield**](https://github.com/NayonCodeX/linkshield) | Suspicious-link & phishing checker — analyses the address only, never visits it | [🌐 Live](https://nayoncodex.github.io/linkshield/) |
+| 🕵️ | [**FingerprintLab**](https://github.com/NayonCodeX/fingerprintlab) | See how websites fingerprint your browser — 100% local | [🌐 Live](https://nayoncodex.github.io/fingerprintlab/) |
+| 🔎 | [**TrafficLens**](https://github.com/NayonCodeX/trafficlens) | Website traffic & SEO analyser — speed, HTTPS, security headers, SEO score | [🌐 Live](https://nayoncodex.github.io/trafficlens/) |
+| 🔑 | [**PassForge**](https://github.com/NayonCodeX/passforge) | Offline crypto-grade password & passphrase generator — never stored or sent | [🌐 Live](https://nayoncodex.github.io/passforge/) |
+| #️⃣ | [**HashCheck**](https://github.com/NayonCodeX/hashcheck) | File hash verifier — check downloads are genuine | [🌐 Live](https://nayoncodex.github.io/hashcheck/) |
+
+</div>
+
+---
+
+## 📱 All My Apps & Tools
 
 <div align="center">
 
 | | App | What it does | Live |
 |---|---|---|---|
-| 📝 | [**SMART-NOTES**](https://github.com/NayonCodeX/SMART-NOTES) | Free offline-first notes app — notes, to-do checklists, voice notes, dictation & reminders | [🌐 Live](https://nayoncodex.github.io/SMART-NOTES/) |
-| 💻 | [**GITORA**](https://github.com/NayonCodeX/GITORA) | Browser terminal & Git playground — Linux commands, virtual file system & Git, offline | [🌐 Live](https://nayoncodex.github.io/GITORA/) |
-| 📄 | [**DOCMIFY**](https://github.com/NayonCodeX/DOCMIFY) | Free PDF tools — view, merge, split, rotate, images to PDF & text stamps, all offline | [🌐 Live](https://nayoncodex.github.io/DOCMIFY/) |
-| 🔒 | [**NCX-APP-LOCK**](https://github.com/NayonCodeX/NCX-APP-LOCK) | App lock with PIN / pattern, vault & intruder log — salted SHA-256, fully offline | [🌐 Live](https://nayoncodex.github.io/NCX-APP-LOCK/) |
-| ✨ | [**CRAFTLY**](https://github.com/NayonCodeX/CRAFTLY) | AI-powered website builder — live preview, responsive templates, code editor & export | [🌐 Live](https://nayoncodex.github.io/CRAFTLY/) |
-| 🎧 | [**AURIX-MUSIC-PLAYER**](https://github.com/NayonCodeX/AURIX-MUSIC-PLAYER) | Premium offline Android music player — background playback, lock-screen controls, 5-band EQ | [🌐 Live](https://nayoncodex.github.io/AURIX-MUSIC-PLAYER/) |
-| 🧰 | [**DEVKIT**](https://github.com/NayonCodeX/DEVKIT) | Mobile-first developer toolkit + AI coding workspace — 30 tools, 10 AI modes, in-app GitHub push | Repo only |
-| 🔐 | [**NexaAuth**](https://github.com/NayonCodeX/nexaauth) | 2FA authenticator — TOTP codes, QR scan, encrypted vault, PIN lock, offline-first | Repo only |
-| 🛡️ | [**WiFi Guard**](https://github.com/NayonCodeX/wifi-guard) | Check your own home WiFi security — password strength, router checklist & safety tips | [🌐 Live](https://nayon-wifi-guard-nayoncodex.vercel.app/) |
-| 🌐 | [**IP Guard**](https://github.com/NayonCodeX/ip-guard) | Check your IP, VPN, WebRTC leaks & privacy score — defensive only | [🌐 Live](https://ip-guard-nayoncodex.vercel.app/) |
-| 💻 | [**Command Center**](https://github.com/NayonCodeX/command-center) | Cyber-hacker hub — real interactive terminal, command list & tools | [🌐 Live](https://command-center-nayoncodex.vercel.app/) |
-| 📈 | [**TradePulse**](https://github.com/NayonCodeX/tradepulse) | Quotex binary-options research tool — CALL/PUT signals, expiry & OTC pairs | [🌐 Live](https://tradepulse-nayoncodex.vercel.app/) |
-| 📍 | [**GeoPulse**](https://github.com/NayonCodeX/geopulse) | Live GPS tracker — map, routes, geofence, offline-first, GPX export | [🌐 Live](https://geopulse-nayoncodex.vercel.app/) |
-| 👤 | [**NayonCodeX**](https://github.com/NayonCodeX) | This profile — my GitHub home | — |
+| 💬 | [**JelaAdda**](https://github.com/NayonCodeX/jelaadda) | Anonymous district chat for Bangladesh — real-time, no signup | [🌐 Live](https://nayoncodex.github.io/jelaadda/) |
+| ⏰ | [**TIME-X**](https://github.com/NayonCodeX/timex-clock) | Clock, world clock, alarms, stopwatch, timer & Bengali calendar | [🌐 Live](https://nayoncodex.github.io/timex-clock/) |
+| 🍅 | [**FocusFlow**](https://github.com/NayonCodeX/focusflow) | Pomodoro focus timer with tasks & daily stats, offline | [🌐 Live](https://nayoncodex.github.io/focusflow/) |
+| 🏞️ | [**JomiCalc**](https://github.com/NayonCodeX/jomicalc) | Bangladesh land converter — shotok, katha, bigha, acre & price | [🌐 Live](https://nayoncodex.github.io/jomicalc/) |
+| ৳ | [**TakaCalc**](https://github.com/NayonCodeX/takacalc) | EMI, savings, zakat, currency & percentage calculator | [🌐 Live](https://nayoncodex.github.io/takacalc/) |
+| 📝 | [**Smart Notes**](https://github.com/NayonCodeX/SMART-NOTES) | Simple offline notes with voice notes & reminders | [🌐 Live](https://nayoncodex.github.io/SMART-NOTES/) |
+| 💻 | [**GITORA**](https://github.com/NayonCodeX/GITORA) | Browser terminal & Git playground, offline | [🌐 Live](https://nayoncodex.github.io/GITORA/) |
+| 📄 | [**DOCMIFY**](https://github.com/NayonCodeX/DOCMIFY) | Free PDF tools — merge, split, rotate, images to PDF, offline | [🌐 Live](https://nayoncodex.github.io/DOCMIFY/) |
+| 🔒 | [**NCX App Lock**](https://github.com/NayonCodeX/NCX-APP-LOCK) | App lock with PIN / pattern, vault & intruder log, offline | [🌐 Live](https://nayoncodex.github.io/NCX-APP-LOCK/) |
+| ✨ | [**CRAFTLY**](https://github.com/NayonCodeX/CRAFTLY) | AI website builder with live preview & export | [🌐 Live](https://nayoncodex.github.io/CRAFTLY/) |
+| 🎧 | [**AURIX**](https://github.com/NayonCodeX/AURIX-MUSIC-PLAYER) | Premium offline music player with 5-band EQ | [🌐 Live](https://nayoncodex.github.io/AURIX-MUSIC-PLAYER/) |
+| 🧰 | [**DEVKIT**](https://github.com/NayonCodeX/DEVKIT) | Mobile-first developer toolkit + AI coding workspace | Repo |
+| 💬 | [**SMSVault**](https://github.com/NayonCodeX/smsvault) | Back up your own SIM SMS with search & export | [⬇️ APK](https://github.com/NayonCodeX/smsvault/releases) |
+| 💻 | [**Command Center**](https://github.com/NayonCodeX/command-center) | Cyber-style hub with a real interactive terminal | [🌐 Live](https://command-center-nayoncodex.vercel.app/) |
+| 🌐 | [**Portfolio**](https://github.com/NayonCodeX/NayonCodeX.github.io) | My portfolio — all projects in one place | [🌐 Live](https://nayoncodex.github.io/) |
 
 </div>
 
-> 📥 **Download any app:** open its repo → green **Code** button → **Download ZIP** — or use the ZIP link in each repo's README.
+> 📥 **Download any app:** open its repo → **Releases** → download the ZIP or APK. Web apps install on your phone — open the live link → **Add to Home screen**.
 
 > 🎬 **Also:** [Doodlebug Diaries](https://www.youtube.com/channel/UCcYiZkGZ-HeTpcaZW18L1DQ) — my English kids-animation YouTube channel (Shorts only).
-
-Made by Nayon Ahamed — [NayonCodeX](https://github.com/NayonCodeX) — [Facebook](https://facebook.com/NayonAhamedOfficial)
 
 ---
 
@@ -117,14 +136,12 @@ Made by Nayon Ahamed — [NayonCodeX](https://github.com/NayonCodeX) — [Facebo
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=NayonCodeX&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NayonCodeX&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=NayonCodeX&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NayonCodeX&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top languages" />
 
-<img src="https://github-readme-streak-stats.demolab.com/?user=NayonCodeX&theme=tokyonight&hide_border=true" height="170" />
+<img src="https://github-readme-streak-stats.demolab.com/?user=NayonCodeX&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NayonCodeX&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=NayonCodeX&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NayonCodeX&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph" />
 
 </div>
 
@@ -134,16 +151,18 @@ Made by Nayon Ahamed — [NayonCodeX](https://github.com/NayonCodeX) — [Facebo
 
 <div align="center">
 
-<a href="https://github.com/NayonCodeX"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.instagram.com/cyber.nayon"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://www.facebook.com/NayonAhamedOfficial"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<a href="https://www.youtube.com/channel/UCcYiZkGZ-HeTpcaZW18L1DQ"><img src="https://img.shields.io/badge/YouTube-Doodlebug_Diaries-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+<a href="https://nayoncodex.github.io/"><img src="https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/NayonCodeX"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.facebook.com/NayonAhamedOfficial"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://www.instagram.com/cyber.nayon"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.youtube.com/channel/UCcYiZkGZ-HeTpcaZW18L1DQ"><img src="https://img.shields.io/badge/YouTube-Doodlebug_Diaries-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 
 <br><br>
 
-**✨ Building Apps, AI & Digital Experiences — from Bangladesh, for the world. ✨**<br>
-*— NAYON AHAMED | NayonCodeX Technologies*
+**✨ Building Apps, AI & Digital Experiences — from Bangladesh, for the world. ✨**
+
+*Made by **Nayon Ahamed** ([NayonCodeX](https://github.com/NayonCodeX)) · [Facebook](https://www.facebook.com/NayonAhamedOfficial) · NayonCodeX Technologies*
 
 </div>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7F52FF,100:00D4FF&height=120&section=footer)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="Footer" />
