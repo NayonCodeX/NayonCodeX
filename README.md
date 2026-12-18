@@ -21,6 +21,7 @@
 <br><br>
 
 [![Portfolio](https://img.shields.io/badge/%24_Portfolio-nayoncodex.github.io-00ff41?style=for-the-badge)](https://nayoncodex.github.io/)
+[![ScanSite](https://img.shields.io/badge/%24_ScanSite-Website_Security_Scanner-00ff41?style=for-the-badge)](https://nayoncodex.github.io/scansite/)
 [![JelaAdda](https://img.shields.io/badge/%24_JelaAdda-Anonymous_District_Chat-006A4E?style=for-the-badge)](https://nayoncodex.github.io/jelaadda/)
 [![All Apps](https://img.shields.io/badge/%24_All_Apps-Live_and_Downloadable-000000?style=for-the-badge)](#-ls-all-apps)
 [![Download](https://img.shields.io/badge/%24_Download-Releases_and_APKs-00ff41?style=for-the-badge)](#-ls-all-apps)
@@ -41,7 +42,7 @@ focus     : defensive security and privacy — check your own safety
 status    : [████████████████████] shipping regularly
 
 root@nayoncodex:~$ ./init --projects
-[ OK ] JelaAdda online        [ OK ] Security tools loaded
+[ OK ] JelaAdda online        [ OK ] ScanSite scanner live
 [ OK ] AURIX released         [ OK ] Releases published
 ```
 
@@ -96,6 +97,7 @@ root@nayoncodex:~$ ./init --projects
 
 | | Tool | What it does | Try it |
 |---|---|---|---|
+| 🔍 | [**ScanSite**](https://github.com/NayonCodeX/scansite) | Website security scanner — SSL, headers, DNS, SPF/DMARC, SEO score, 40 features, Bangla + English, runs in browser | [🌐 Live](https://nayoncodex.github.io/scansite/) |
 | 🛡️ | [**WiFi Guard**](https://github.com/NayonCodeX/wifi-guard) | Check your own home WiFi security — password strength & router checklist | [🌐 Live](https://nayon-wifi-guard-nayoncodex.vercel.app/) |
 | 🌐 | [**IP Guard**](https://github.com/NayonCodeX/ip-guard) | Check your IP, VPN, WebRTC leaks & privacy score | [🌐 Live](https://ip-guard-nayoncodex.vercel.app/) |
 | 🔗 | [**LinkShield**](https://github.com/NayonCodeX/linkshield) | Suspicious-link & phishing checker — analyses the address only, never visits it | [🌐 Live](https://nayoncodex.github.io/linkshield/) |
